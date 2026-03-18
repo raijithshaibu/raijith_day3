@@ -1,0 +1,23 @@
+
+
+<div class="container d-flex justify-content-between  ">
+   <div class="row pt-5 pb-5 g-5">
+@for (item of courses; track item.id) {
+  
+    <div class="col-4">
+<div class="card h-100" style="width: 18rem;">
+  <img src="{{item.image}}" >
+  <div class="course-content d-flex flex-column align-items-start p-3">
+    <h5 > {{item.title}} </h5>
+    <p class="card-text flex-grow-1"> {{item.description}} </p>
+    <a href="#" class="btn btn-primary">Go to Course</a>
+  </div>
+</div>
+</div>
+
+} @empty {
+<li>There are no items.</li>
+
+}
+</div>
+</div>
